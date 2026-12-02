@@ -1,0 +1,67 @@
+name: Validar atividades do aluno
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lessons/2/**'
+      - 'lessons/3/**'
+      - 'lessons/aula-07-estado-filtros/projeto/**'
+      - 'lessons/extra/atividade-estruturas/**'
+      - '.github/workflows/validar-atividades-aluno.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CI: '1'
+      EXPO_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: npm 11
+        run: npm install --global npm@11.19.0
+      - name: Aula 04 — EDA
+        working-directory: lessons/2/eda-project
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+      - name: Aula 04 — Memórias
+        working-directory: lessons/2/memory-project
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+      - name: Aulas 05 e 06 — Memórias com navegação e formulário
+        working-directory: lessons/3/aula05-memorias
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+          npm run conferir
+          npm run contraste
+          npm test
+          npm run export:web
+      - name: Aula 05 — EDA
+        working-directory: lessons/3/aula05-eda
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+          npm run conferir
+          npm run contraste
+          npm test
+          npm run export:web
+      - name: Aula 07 — rubrica e compilação
+        working-directory: lessons/aula-07-estado-filtros/projeto
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+          npm test
+      - name: Estruturas de Dados — oito fases
+        working-directory: lessons/extra/atividade-estruturas
+        run: |
+          npm install --no-audit --no-fund
+          npm run typecheck
+          npm run check
