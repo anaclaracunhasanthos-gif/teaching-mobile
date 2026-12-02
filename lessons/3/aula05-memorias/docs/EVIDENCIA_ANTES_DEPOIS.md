@@ -1,27 +1,30 @@
-# Evidências de interface — Aula 05 (Memórias Quilombolas)
+# Evidências — Memórias Quilombolas
 
-## Capturas disponíveis da versão atual
-- [Três cartões sem seleção](./evidencia-memorias-inicial.png)
-- [Cartão selecionado com detalhes](./evidencia-memorias-depois.png)
+## Comparação verificável entre versões
 
-**Atenção:** as duas imagens são estados diferentes da **versão atual**. A imagem denominada “depois” não demonstra, por si só, uma comparação com a interface anterior às modificações.
+| ANTES — código no commit `5246230` | DEPOIS — código atual |
+|---|---|
+| Os cartões não declaravam papel, nome, dica ou estado selecionado acessíveis; não tinham feedback visual específico ao toque. | Os cartões receberam informações de acessibilidade, feedback visual ao pressionar e indicação acessível e textual da seleção. |
+| [Consultar o código anterior](https://github.com/anaclaracunhasanthos-gif/teaching-mobile/blob/5246230/lessons/3/aula05-memorias/app/index.tsx) | [Consultar o código atual](https://github.com/anaclaracunhasanthos-gif/teaching-mobile/blob/main/lessons/3/aula05-memorias/app/index.tsx) |
 
-## Antes das alterações
-Não há captura contemporânea da versão anterior no repositório. A auditoria retrospectiva do código no commit `5246230` documenta barreiras existentes naquela versão, mas não substitui uma captura visual.
+Essa tabela documenta **mudanças comprováveis no código**. Não é uma comparação de duas capturas de tela.
 
-- [Auditoria da interface](./AUDITORIA_INTERFACE.md)
-- [Relatório do teste cruzado](./relatorio_teste_cruzado_memorias.md)
+## Capturas reais já disponíveis da versão atual
 
-## Melhorias documentadas
-- Semântica acessível dos cartões (papel, nome, dica e estado selecionado).
-- Feedback visual ao pressionar.
-- Indicação textual da memória selecionada.
-- Funcionamento registrado: seleção exibe detalhes e novo toque desfaz a seleção.
+![Estado inicial da versão atual](./evidencia-memorias-inicial.png)
 
-## Como completar a comparação visual
-1. Abrir uma cópia isolada do código no commit `5246230`, sem alterar a versão atual.
-2. Executar a aplicação anterior e capturar sua interface.
-3. Identificar a imagem como **“ANTES — reconstrução a partir do commit 5246230”**, informando a data real da nova captura.
-4. Colocar essa captura ao lado das imagens atuais, identificadas como **“DEPOIS — versão atual”**.
+![Estado após interação na versão atual](./evidencia-memorias-depois.png)
 
-**Situação:** evidência da versão atual disponível; captura reconstruída da versão anterior ainda pendente. Não foram criadas nem apresentadas imagens antigas fictícias.
+As duas imagens acima são capturas de **estados diferentes da versão atual**. Não devem ser rotuladas como antes e depois da alteração do código.
+
+## Captura anterior — situação
+
+A captura da interface antiga **ainda não foi gerada**. O repositório contém o código antigo no commit `5246230`, mas não uma captura histórica da tela. Para completar a evidência visual é necessário executar esse commit em ambiente Expo Web e capturar a tela, rotulando a imagem como **“ANTES — reconstrução da versão anterior”**. A captura atual deve ser rotulada **“DEPOIS — versão atual”**.
+
+## Teste por pares
+
+O relato da estudante sobre as dificuldades percebidas pela dupla está registrado em [TESTE_CRUZADO.md](./TESTE_CRUZADO.md). Não foi fornecido resultado de um novo teste após as correções.
+
+## Fonte técnica
+
+[Auditoria da interface](./AUDITORIA_INTERFACE.md) e [relatório do teste cruzado](./relatorio_teste_cruzado_memorias.md).
