@@ -1,21 +1,20 @@
-# Ticket individual — Aula 5
+# Ticket individual — Aula 05 (EDA / Permanência)
 
-Nome: não informado
+**Nome:** preencher pelo estudante antes da entrega.
 
-1. Qual barreira sua dupla encontrou **antes** de editar o código?
+## 1. Qual barreira foi identificada antes da edição?
+A revisão retrospectiva do código anterior (commit `5246230`) identificou que o filtro não possuía nome, papel ou dica acessível, não tinha feedback visual específico ao pressionar e não garantia altura mínima de toque de 48 dp. Essas constatações são da auditoria do código, não de observação presencial documentada.
 
-> A observação inicial da dupla não foi fornecida. Na revisão retrospectiva do baseline, o botão não tinha semântica acessível explícita nem feedback `pressed`.
+## 2. Qual decisão de layout foi adotada?
+O cabeçalho passou a utilizar uma imagem local decorativa e organização por Flexbox, para distribuir os elementos e melhorar a leitura sem alterar a lógica da Aula 04.
 
-2. Cite uma decisão de layout e diga o que ela melhorou.
+## 3. Qual decisão de acessibilidade/interação foi adotada e quem se beneficia?
+Foram adicionados papel, nome e dica acessíveis ao filtro, feedback durante o toque e altura mínima de 48 dp. Isso beneficia usuários de leitores de tela e pessoas que precisam de uma área de toque maior.
 
-> O cabeçalho usa imagem local decorativa e Flexbox para organizar identidade e imagem sem competir com o conteúdo.
+## 4. O que a dupla visitante encontrou?
+**Pendente de confirmação da pessoa que testou.** Não há registro verificável do que a dupla visitante percebeu. Possíveis barreiras de usabilidade estão analisadas em [relatorio_teste_cruzado_eda.md](./relatorio_teste_cruzado_eda.md), mas não devem ser atribuídas a um visitante sem confirmação.
 
-3. Cite uma decisão de acessibilidade/interação e diga quem se beneficia.
+## 5. Como foi utilizada a IA?
+A IA auxiliou na análise retrospectiva do código, na redação da documentação e na organização das evidências. As informações foram confrontadas com os registros do repositório; a observação presencial não foi validada.
 
-> O controle tem papel/nome acessível, dica, feedback `pressed` e alvo mínimo explícito; isso ajuda pessoas que usam leitor de tela ou têm limitações motoras.
-
-4. O que a outra dupla encontrou que vocês não tinham percebido?
-
-> O estudante confirmou no chat que realizou o teste por pares, mas o achado e o comentário da outra dupla não foram enviados.
-
-O nome e as respostas pessoais devem ser confirmados pelo estudante antes da entrega final.
+**Antes de entregar:** confirmar o nome, a observação real do visitante e a correção realizada após esse teste.
