@@ -16,6 +16,12 @@ A auditoria confirma os problemas técnicos e as melhorias, enquanto a atribuiç
 A verificação automatizada registrou 3 cartões sem seleção; ao selecionar, apareceram a indicação e o painel de detalhes; ao tocar novamente, ambos foram removidos. Testes de domínio, tipagem e contraste passaram; `npm run conferir` marcou 5/5.
 
 ### Evidências e conclusão
-As capturas da versão atual estão em [EVIDENCIA_ANTES_DEPOIS.md](./EVIDENCIA_ANTES_DEPOIS.md). A captura da versão anterior ainda precisa ser produzida. O relato da dupla e as melhorias técnicas estão documentados; não há confirmação de um reteste da dupla após as correções.
+As capturas da versão atual estão em [EVIDENCIA_ANTES_DEPOIS.md](./EVIDENCIA_ANTES_DEPOIS.md). A captura da versão anterior ainda precisa ser produzida. O relato da dupla e as melhorias técnicas estão documentados; o reteste positivo foi confirmado pela estudante e está registrado abaixo.
 
 Ver também [TESTE_CRUZADO.md](./TESTE_CRUZADO.md) e [AUDITORIA_INTERFACE.md](./AUDITORIA_INTERFACE.md).
+
+## Reteste pela dupla após as correções — confirmação da estudante
+
+A estudante confirmou em 02/12/2026 que sua irmã testou novamente o aplicativo após as melhorias e relatou **resultado positivo**: a utilização ficou mais fácil, com respostas visuais ao toque mais claras e melhor indicação do estado de seleção. Assim, **a etapa de confirmação do reteste pela dupla está concluída**, conforme o relato da estudante.
+
+Este resultado é um relato da participante transmitido pela estudante; não é uma observação presencial nem um teste independente realizado pela IA. A verificação técnica automatizada está registrada separadamente.
