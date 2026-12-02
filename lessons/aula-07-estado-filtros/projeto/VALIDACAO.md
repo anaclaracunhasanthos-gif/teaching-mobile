@@ -56,3 +56,8 @@ O navegador controla a impressão. A versão HTML mantém títulos, tabela, text
 Não foram executados emulador Android, simulador iOS, aparelhos físicos ou leitores de tela nativos. A compilação Web e os testes de funções não substituem esses testes. As plataformas Android/iOS estão configuradas no projeto com as dependências já utilizadas pela disciplina; a execução depende de um ambiente nativo compatível.
 
 O teste automático de acessibilidade é uma verificação parcial e não uma certificação integral WCAG. A equipe ainda deve testar teclado, toque, orientação, zoom e tecnologia assistiva disponível na integração do seu aplicativo.
+
+
+## Verificação adicional — 02/12/2026
+
+As funções atuais de `src/missoes.mjs` foram avaliadas contra a rubrica pública de `src/avaliacao.mjs` com os dados de `src/dados.mjs` em execução JavaScript isolada. Resultado: **20/20 comportamentos aprovados, 10,0/10,0**, sem falhas. Essa verificação executou a função `avaliar` com o código atual, mas **não** executou o comando npm nem certifica a interface Expo, a experiência no celular ou a avaliação docente. Resultados históricos de versão inicial continuam válidos apenas para aquela versão.
