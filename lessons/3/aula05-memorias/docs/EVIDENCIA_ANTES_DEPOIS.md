@@ -17,26 +17,19 @@ Essa tabela documenta **mudanças comprováveis no código**. Não é uma compar
 
 As duas imagens acima são capturas de **estados diferentes da versão atual**. Não devem ser rotuladas como antes e depois da alteração do código.
 
-## Captura anterior — situação
+## Captura real da versão anterior — pendente
 
-A captura da interface antiga **ainda não foi gerada**. O repositório contém o código antigo no commit `5246230`, mas não uma captura histórica da tela. Para completar a evidência visual é necessário executar esse commit em ambiente Expo Web e capturar a tela, rotulando a imagem como **“ANTES — reconstrução da versão anterior”**. A captura atual deve ser rotulada **“DEPOIS — versão atual”**.
+O código anterior está disponível no commit [\`5246230\`](https://github.com/anaclaracunhasanthos-gif/teaching-mobile/tree/5246230), mas **não existe captura autêntica da versão antiga neste repositório**. Para obter uma imagem real, é necessário executar a versão daquele commit no Expo e fazer uma captura diretamente da tela. Não utilizar reconstruções ilustrativas como evidência fotográfica.
 
 ## Teste por pares
 
-O relato da estudante sobre as dificuldades percebidas pela dupla está registrado em [TESTE_CRUZADO.md](./TESTE_CRUZADO.md). Não foi fornecido resultado de um novo teste após as correções.
+O relato da estudante sobre as dificuldades percebidas pela dupla está registrado em [TESTE_CRUZADO.md](./TESTE_CRUZADO.md). A estudante informou que sua dupla realizou novo teste após as correções, com resultado positivo; o registro consta em TESTE_CRUZADO.md. É relato informado, não observação independente.
 
 ## Fonte técnica
 
 [Auditoria da interface](./AUDITORIA_INTERFACE.md) e [relatório do teste cruzado](./relatorio_teste_cruzado_memorias.md).
 
-## Comparação visual documentada
 
-**ANTES — reconstrução ilustrativa a partir do código histórico (commit `5246230`), não captura real do Expo:**
+## Integridade das imagens
 
-![Reconstrução da interface anterior](./reconstrucao-antes-memorias.svg)
-
-**DEPOIS — captura da versão atual:**
-
-![Captura da interface atual](./evidencia-memorias-inicial.png)
-
-A imagem ANTES é uma representação visual derivada do código antigo e pode diferir da renderização exata em um dispositivo. Não deve ser apresentada como captura de tela histórica autêntica.
+As imagens mostradas neste relatório (evidencia-memorias-inicial.png e evidencia-memorias-depois.png) são capturas dos dois estados da versão atual. As reconstruções SVG anteriores foram retiradas da apresentação das evidências por não serem capturas reais. A comparação de código permanece verificável pelo histórico do Git.
