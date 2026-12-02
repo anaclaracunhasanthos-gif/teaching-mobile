@@ -1,6 +1,6 @@
 # Ticket individual — Aula 05 (Memórias Quilombolas)
 
-**Nome:** preencher pelo estudante antes da entrega.
+**Nome:** Ana Clara Cunha Santos.
 
 ## 1. Qual barreira foi identificada antes da edição?
 A revisão retrospectiva do código anterior (commit `5246230`) identificou que os cartões não comunicavam adequadamente seu papel e estado selecionado a leitores de tela, além de não terem feedback visual específico durante o toque. Essas constatações são da auditoria do código, não de observação presencial documentada.
