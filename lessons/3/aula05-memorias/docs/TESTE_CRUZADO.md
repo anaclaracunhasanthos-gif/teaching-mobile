@@ -22,4 +22,10 @@ As melhorias são comprovadas pela auditoria do código, mas a ordem cronológic
 - Novo toque: remoção da seleção e do painel.
 - Testes de domínio, `npm run typecheck` e `npm run contraste` aprovados; `npm run conferir`: 5/5.
 
-**Nota:** o teste automatizado não substitui o relato da dupla. A duração exata do teste e uma nova avaliação da dupla após as correções não foram informadas.
+**Nota:** o teste automatizado não substitui o relato da dupla. A duração exata do teste e a avaliação positiva após as correções foi confirmada pela estudante.
+
+## Reteste pela dupla após as correções — confirmação da estudante
+
+A estudante confirmou em 02/12/2026 que sua irmã testou novamente o aplicativo após as melhorias e relatou **resultado positivo**: a utilização ficou mais fácil, com respostas visuais ao toque mais claras e melhor indicação do estado de seleção. Assim, **a etapa de confirmação do reteste pela dupla está concluída**, conforme o relato da estudante.
+
+Este resultado é um relato da participante transmitido pela estudante; não é uma observação presencial nem um teste independente realizado pela IA. A verificação técnica automatizada está registrada separadamente.
