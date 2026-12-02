@@ -29,12 +29,12 @@ jobs:
         working-directory: lessons/2/eda-project
         run: |
           npm install --no-audit --no-fund
-          npm run typecheck
+          npx tsc --noEmit
       - name: Aula 04 — Memórias
         working-directory: lessons/2/memory-project
         run: |
           npm install --no-audit --no-fund
-          npm run typecheck
+          npx tsc --noEmit
       - name: Aulas 05 e 06 — Memórias com navegação e formulário
         working-directory: lessons/3/aula05-memorias
         run: |
