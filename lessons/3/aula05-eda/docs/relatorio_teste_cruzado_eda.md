@@ -15,6 +15,18 @@ Conforme o registro do repositório, inicialmente eram exibidos três indicadore
 - **Resultado da verificação automatizada registrada:** o filtro alternou corretamente entre dois indicadores em atenção e os três indicadores da lista completa.
 - **Benefício esperado:** facilitar a identificação do estado do filtro e da ação de retorno.
 
+### Barreiras e correções documentadas na auditoria do código
+
+A revisão retrospectiva do baseline `5246230`, registrada em [AUDITORIA_INTERFACE.md](./AUDITORIA_INTERFACE.md), identificou:
+
+| Barreira | Correção documentada |
+|---|---|
+| Filtro sem papel, nome e dica acessíveis | Inclusão de propriedades de acessibilidade no controle |
+| Ausência de feedback visual durante o toque | Estilo dependente do estado pressed |
+| Alvo de toque sem altura mínima explícita | Área de toque com altura mínima de 48 dp |
+
+Essas barreiras foram identificadas por análise retrospectiva do código, não por observação confirmada da dupla visitante. As correções são melhorias documentadas na implementação; não há comprovação de que tenham ocorrido após o teste cego. As evidências atuais estão em [EVIDENCIA_ANTES_DEPOIS.md](./EVIDENCIA_ANTES_DEPOIS.md).
+
 ### Teste cego por pares
 
 A atividade exige que outra dupla utilize a interface durante 60 segundos, sem orientação. As barreiras acima são hipóteses de usabilidade, não observações confirmadas de uma dupla visitante. As melhorias já constam da interface, mas não há registro que comprove que foram realizadas em resposta ao teste cego. A validação por pares e o resultado após eventual correção permanecem sem confirmação.
