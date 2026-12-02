@@ -1,37 +1,21 @@
 # Relatório — Aula 05: Memórias Quilombolas
 ## Boss Fight — Teste Cego por Pares
-**Data da verificação registrada:** 02/12/2026
 
 ### Objetivo
-Avaliar a clareza e a facilidade de seleção dos cartões de memórias e da apresentação das informações correspondentes.
+Avaliar a clareza e a acessibilidade da interação e seleção dos cartões de memórias.
 
-### Resultados da verificação funcional
-Conforme o registro do repositório, inicialmente eram exibidos três cartões, sem seleção. Ao selecionar um cartão, apareceu o texto “MEMÓRIA SELECIONADA” e o painel exibiu o título e o resumo. Ao tocar novamente no mesmo cartão, a seleção e o painel foram removidos. Os testes de domínio, a verificação de tipos e a verificação de contraste passaram; o comando `npm run conferir` registrou 5/5.
+### Dificuldades observadas pela dupla
+Segundo relato da estudante sobre a análise feita pela dupla visitante, foram observadas dificuldades relacionadas à **acessibilidade, interação com os elementos e feedback visual**, incluindo a necessidade de respostas visuais ao toque e de indicação clara do estado de seleção.
 
-### Análise de usabilidade assistida por IA
+### Análise técnica e melhorias
+A auditoria da versão anterior (commit `5246230`) identificou falta de informações acessíveis nos cartões, ausência de feedback visual específico ao toque e falta de comunicação acessível do estado selecionado. Na versão atual, os cartões possuem propriedades de acessibilidade, feedback visual ao pressionar e indicação do estado selecionado, inclusive pelo texto “MEMÓRIA SELECIONADA”.
 
-- **Possível barreira:** dificuldade de identificar visualmente qual cartão está selecionado.
-- **Melhoria existente na interface:** o cartão selecionado apresenta o texto “MEMÓRIA SELECIONADA”, acompanhado de um painel com título e resumo.
-- **Resultado da verificação automatizada registrada:** a seleção exibiu a indicação textual e o painel; um novo toque removeu a seleção e o painel.
-- **Benefício esperado:** facilitar o reconhecimento da memória selecionada sem depender apenas de sinais visuais.
+A auditoria confirma os problemas técnicos e as melhorias, enquanto a atribuição da observação à dupla é baseada no relato fornecido pela estudante. Não foi informada a sequência temporal entre o teste e cada correção.
 
-### Barreiras e correções documentadas na auditoria do código
+### Verificação funcional — 02/12/2026
+A verificação automatizada registrou 3 cartões sem seleção; ao selecionar, apareceram a indicação e o painel de detalhes; ao tocar novamente, ambos foram removidos. Testes de domínio, tipagem e contraste passaram; `npm run conferir` marcou 5/5.
 
-A revisão retrospectiva do baseline `5246230`, registrada em [AUDITORIA_INTERFACE.md](./AUDITORIA_INTERFACE.md), identificou:
+### Evidências e conclusão
+As capturas da versão atual estão em [EVIDENCIA_ANTES_DEPOIS.md](./EVIDENCIA_ANTES_DEPOIS.md). A captura da versão anterior ainda precisa ser produzida. O relato da dupla e as melhorias técnicas estão documentados; não há confirmação de um reteste da dupla após as correções.
 
-| Barreira | Correção documentada |
-|---|---|
-| Cartão sem papel, nome, dica e estado acessíveis | Inclusão de propriedades de acessibilidade |
-| Ausência de feedback visual durante o toque | Estilo dependente do estado pressed |
-| Estado de seleção não comunicado explicitamente à tecnologia assistiva | Inclusão de estado selecionado acessível e indicação textual |
-
-Essas barreiras foram identificadas por análise retrospectiva do código, não por observação confirmada da dupla visitante. As correções são melhorias documentadas na implementação; não há comprovação de que tenham ocorrido após o teste cego. As evidências atuais estão em [EVIDENCIA_ANTES_DEPOIS.md](./EVIDENCIA_ANTES_DEPOIS.md).
-
-### Teste cego por pares
-
-A atividade exige que outra dupla utilize a interface durante 60 segundos, sem orientação. As barreiras acima são hipóteses de usabilidade, não observações confirmadas de uma dupla visitante. As melhorias já constam da interface, mas não há registro que comprove que foram realizadas em resposta ao teste cego. A validação por pares e o resultado após eventual correção permanecem sem confirmação.
-
-### Conclusão
-A verificação registrada indica que a seleção e a remoção da seleção funcionam conforme esperado. A conclusão sobre a experiência da dupla depende do registro da observação e da correção correspondente.
-
-Fonte: https://github.com/anaclaracunhasanthos-gif/teaching-mobile/blob/main/lessons/3/aula05-memorias/docs/TESTE_CRUZADO.md
+Ver também [TESTE_CRUZADO.md](./TESTE_CRUZADO.md) e [AUDITORIA_INTERFACE.md](./AUDITORIA_INTERFACE.md).
