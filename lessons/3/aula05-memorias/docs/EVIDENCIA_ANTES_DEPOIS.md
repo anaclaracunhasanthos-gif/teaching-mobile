@@ -28,3 +28,15 @@ O relato da estudante sobre as dificuldades percebidas pela dupla está registra
 ## Fonte técnica
 
 [Auditoria da interface](./AUDITORIA_INTERFACE.md) e [relatório do teste cruzado](./relatorio_teste_cruzado_memorias.md).
+
+## Comparação visual documentada
+
+**ANTES — reconstrução ilustrativa a partir do código histórico (commit `5246230`), não captura real do Expo:**
+
+![Reconstrução da interface anterior](./reconstrucao-antes-memorias.svg)
+
+**DEPOIS — captura da versão atual:**
+
+![Captura da interface atual](./evidencia-memorias-inicial.png)
+
+A imagem ANTES é uma representação visual derivada do código antigo e pode diferir da renderização exata em um dispositivo. Não deve ser apresentada como captura de tela histórica autêntica.
