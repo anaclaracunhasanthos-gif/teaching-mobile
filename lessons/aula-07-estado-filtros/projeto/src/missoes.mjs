@@ -8,7 +8,7 @@ export function classificarTela(status, base, visiveis) {
 export function filtrar(registros, busca, categoria = 'Todas', periodo = 'Todos') {
   const termo = String(busca ?? '').trim().toLowerCase();
   return registros.filter((item) =>
-    String(item.titulo).toLowerCase().includes(termo) &&
+    String(item.titulo).trim().toLowerCase().includes(termo) &&
     (categoria === 'Todas' || item.categoria === categoria) &&
     (periodo === 'Todos' || item.periodo === periodo)
   );
