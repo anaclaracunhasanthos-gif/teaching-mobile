@@ -1,24 +1,20 @@
 # M1 — Scanner de Barreiras
 
-**Regra:** durante os primeiros 60 segundos, não altere o código. Use o app.
+## Revisão retrospectiva do baseline
 
-| # | Barreira observada | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
+Em 2026-12-02, o baseline do commit `5246230` foi revisado no código. Este registro retrospectivo não substitui a observação presencial de 60 segundos antes da edição.
+
+| # | Barreira identificada no baseline | Evidência no código | Quem pode ser prejudicado? | Prioridade |
 |---|---|---|---|---|
-| 1 |  |  |  | alta / média / baixa |
-| 2 |  |  |  | alta / média / baixa |
-| 3 |  |  |  | alta / média / baixa |
-| 4 |  |  |  | alta / média / baixa |
+| 1 | O botão de filtro não declarava papel, nome acessível nem dica da ação. | O `Pressable` não tinha propriedades `accessibilityRole`, `accessibilityLabel` ou `accessibilityHint`. | Pessoas que usam leitor de tela. | alta |
+| 2 | O botão não tinha feedback visual específico enquanto pressionado. | O estilo era um array estático, sem estado `pressed`. | Pessoas que precisam de confirmação visual da interação. | média |
+| 3 | O alvo de toque não tinha tamanho mínimo explícito. | O estilo definia `paddingVertical`, mas não garantia `minHeight: 48`. | Pessoas com limitações motoras ou que tocam em telas pequenas. | média |
 
-## Duas barreiras que vamos corrigir primeiro
+## Barreiras priorizadas na implementação
 
-1. 
-2. 
+1. Nome, papel e dica acessíveis no controle de filtro.
+2. Feedback ao pressionar e área de toque mínima explícita.
 
-## Perguntas de apoio
+## Limite deste registro
 
-- O que parece acionável?
-- O toque dá uma resposta perceptível?
-- Algum estado importante depende só de cor?
-- O conteúdo está apertado ou sem hierarquia?
-- A ação teria um nome compreensível para um leitor de tela?
-- O alvo de toque parece pequeno?
+As observações acima foram extraídas do baseline do Git, não anotadas durante o exercício inicial. A observação presencial da dupla autora não foi documentada.

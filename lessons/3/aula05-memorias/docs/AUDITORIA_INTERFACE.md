@@ -1,24 +1,20 @@
 # M1 — Scanner de Barreiras
 
-**Regra:** durante os primeiros 60 segundos, não altere o código. Use o app.
+## Revisão retrospectiva do baseline
 
-| # | Barreira observada | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
+Em 2026-12-02, o baseline do commit `5246230` foi revisado no código. Este registro retrospectivo não substitui a observação presencial de 60 segundos antes da edição.
+
+| # | Barreira identificada no baseline | Evidência no código | Quem pode ser prejudicado? | Prioridade |
 |---|---|---|---|---|
-| 1 |  |  |  | alta / média / baixa |
-| 2 |  |  |  | alta / média / baixa |
-| 3 |  |  |  | alta / média / baixa |
-| 4 |  |  |  | alta / média / baixa |
+| 1 | O cartão acionável não declarava papel, nome acessível, dica nem estado selecionado. | O `Pressable` não definia propriedades `accessibilityRole`, `accessibilityLabel`, `accessibilityHint` ou `accessibilityState`. | Pessoas que usam leitor de tela. | alta |
+| 2 | Não havia feedback visual específico enquanto o cartão era pressionado. | O estilo não dependia do estado `pressed`. | Pessoas que precisam de confirmação visual da interação. | média |
+| 3 | A seleção era indicada principalmente pelo estilo do cartão e texto de ação, sem estado acessível explícito. | O baseline trocava “Toque para conhecer/fechar”, mas não informava `selected` à tecnologia assistiva. | Pessoas que usam leitor de tela. | alta |
 
-## Duas barreiras que vamos corrigir primeiro
+## Barreiras priorizadas na implementação
 
-1. 
-2. 
+1. Semântica acessível do cartão e anúncio do estado selecionado.
+2. Feedback visual durante o toque.
 
-## Perguntas de apoio
+## Limite deste registro
 
-- O que parece acionável?
-- O toque dá uma resposta perceptível?
-- Algum estado importante depende só de cor?
-- O conteúdo está apertado ou sem hierarquia?
-- A ação teria um nome compreensível para um leitor de tela?
-- O alvo de toque parece pequeno?
+As observações acima foram extraídas do baseline do Git, não anotadas durante o exercício inicial. A observação presencial da dupla autora não foi documentada.
