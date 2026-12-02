@@ -1,10 +1,27 @@
-# Evidência antes/depois
+# Evidências de interface — Aula 05 (EDA / Permanência)
 
-- Captura ANTES da edição: não foi registrada antes das alterações; não é possível reconstruí-la fielmente.
-- Capturas da versão atual:
-  - [Estado inicial com todos os indicadores](./evidencia-eda-todos.png)
-  - [Filtro de atenção ativo](./evidencia-eda-filtro.png)
-- Mudança principal: o filtro foi verificado no navegador; alterna de 3 indicadores para 2 em atenção, muda o rótulo para “Mostrar todos” e restaura os 3 no toque seguinte.
-- O que permaneceu igual da Aula 4: dados, indicadores e regra de filtragem.
+## Capturas disponíveis da versão atual
+- [Todos os três indicadores](./evidencia-eda-todos.png)
+- [Filtro ativo: dois indicadores em atenção](./evidencia-eda-filtro.png)
 
-As capturas anexas mostram estados atuais do aplicativo, não uma comparação visual feita antes e depois da edição.
+**Atenção:** as duas imagens são estados diferentes da **versão atual**. A imagem denominada “depois” não demonstra, por si só, uma comparação com a interface anterior às modificações.
+
+## Antes das alterações
+Não há captura contemporânea da versão anterior no repositório. A auditoria retrospectiva do código no commit `5246230` documenta barreiras existentes naquela versão, mas não substitui uma captura visual.
+
+- [Auditoria da interface](./AUDITORIA_INTERFACE.md)
+- [Relatório do teste cruzado](./relatorio_teste_cruzado_eda.md)
+
+## Melhorias documentadas
+- Semântica acessível do filtro (papel, nome e dica).
+- Feedback visual ao pressionar.
+- Altura mínima explícita de 48 dp para o alvo de toque.
+- Funcionamento registrado: três indicadores, depois dois filtrados e retorno aos três.
+
+## Como completar a comparação visual
+1. Abrir uma cópia isolada do código no commit `5246230`, sem alterar a versão atual.
+2. Executar a aplicação anterior e capturar sua interface.
+3. Identificar a imagem como **“ANTES — reconstrução a partir do commit 5246230”**, informando a data real da nova captura.
+4. Colocar essa captura ao lado das imagens atuais, identificadas como **“DEPOIS — versão atual”**.
+
+**Situação:** evidência da versão atual disponível; captura reconstruída da versão anterior ainda pendente. Não foram criadas nem apresentadas imagens antigas fictícias.
