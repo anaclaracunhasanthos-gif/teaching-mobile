@@ -1,27 +1,30 @@
-# Evidências de interface — Aula 05 (EDA / Permanência)
+# Evidências — EDA / Permanência
 
-## Capturas disponíveis da versão atual
-- [Todos os três indicadores](./evidencia-eda-todos.png)
-- [Filtro ativo: dois indicadores em atenção](./evidencia-eda-filtro.png)
+## Comparação verificável entre versões
 
-**Atenção:** as duas imagens são estados diferentes da **versão atual**. A imagem denominada “depois” não demonstra, por si só, uma comparação com a interface anterior às modificações.
+| ANTES — código no commit `5246230` | DEPOIS — código atual |
+|---|---|
+| O botão de filtro não declarava papel, nome ou dica acessíveis; não tinha feedback visual específico ao toque nem altura mínima explícita. | O filtro recebeu informações de acessibilidade, feedback visual ao pressionar e altura mínima de 48 dp. |
+| [Consultar o código anterior](https://github.com/anaclaracunhasanthos-gif/teaching-mobile/blob/5246230/lessons/3/aula05-eda/app/index.tsx) | [Consultar o código atual](https://github.com/anaclaracunhasanthos-gif/teaching-mobile/blob/main/lessons/3/aula05-eda/app/index.tsx) |
 
-## Antes das alterações
-Não há captura contemporânea da versão anterior no repositório. A auditoria retrospectiva do código no commit `5246230` documenta barreiras existentes naquela versão, mas não substitui uma captura visual.
+Essa tabela documenta **mudanças comprováveis no código**. Não é uma comparação de duas capturas de tela.
 
-- [Auditoria da interface](./AUDITORIA_INTERFACE.md)
-- [Relatório do teste cruzado](./relatorio_teste_cruzado_eda.md)
+## Capturas reais já disponíveis da versão atual
 
-## Melhorias documentadas
-- Semântica acessível do filtro (papel, nome e dica).
-- Feedback visual ao pressionar.
-- Altura mínima explícita de 48 dp para o alvo de toque.
-- Funcionamento registrado: três indicadores, depois dois filtrados e retorno aos três.
+![Estado inicial da versão atual](./evidencia-eda-todos.png)
 
-## Como completar a comparação visual
-1. Abrir uma cópia isolada do código no commit `5246230`, sem alterar a versão atual.
-2. Executar a aplicação anterior e capturar sua interface.
-3. Identificar a imagem como **“ANTES — reconstrução a partir do commit 5246230”**, informando a data real da nova captura.
-4. Colocar essa captura ao lado das imagens atuais, identificadas como **“DEPOIS — versão atual”**.
+![Estado após interação na versão atual](./evidencia-eda-filtro.png)
 
-**Situação:** evidência da versão atual disponível; captura reconstruída da versão anterior ainda pendente. Não foram criadas nem apresentadas imagens antigas fictícias.
+As duas imagens acima são capturas de **estados diferentes da versão atual**. Não devem ser rotuladas como antes e depois da alteração do código.
+
+## Captura anterior — situação
+
+A captura da interface antiga **ainda não foi gerada**. O repositório contém o código antigo no commit `5246230`, mas não uma captura histórica da tela. Para completar a evidência visual é necessário executar esse commit em ambiente Expo Web e capturar a tela, rotulando a imagem como **“ANTES — reconstrução da versão anterior”**. A captura atual deve ser rotulada **“DEPOIS — versão atual”**.
+
+## Teste por pares
+
+O relato da estudante sobre as dificuldades percebidas pela dupla está registrado em [TESTE_CRUZADO.md](./TESTE_CRUZADO.md). Não foi fornecido resultado de um novo teste após as correções.
+
+## Fonte técnica
+
+[Auditoria da interface](./AUDITORIA_INTERFACE.md) e [relatório do teste cruzado](./relatorio_teste_cruzado_eda.md).
