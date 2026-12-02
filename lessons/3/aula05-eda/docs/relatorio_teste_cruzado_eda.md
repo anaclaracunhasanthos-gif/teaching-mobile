@@ -8,12 +8,16 @@ Avaliar a clareza e a facilidade de uso do filtro de indicadores, preservando a 
 ### Resultados da verificação funcional
 Conforme o registro do repositório, inicialmente eram exibidos três indicadores. Ao ativar o filtro, foram exibidos dois indicadores em atenção e o controle apresentou o texto “Mostrar todos”. Ao desativá-lo, os três indicadores voltaram a aparecer. Os testes de domínio, a verificação de tipos e a verificação de contraste passaram; o comando `npm run conferir` registrou 5/5.
 
-### Teste cego por pares
-A atividade exige que outra dupla utilize a interface durante 60 segundos, sem orientação. A verificação automatizada registrada não substitui essa etapa.
+### Análise de usabilidade assistida por IA
 
-- Barreira observada pela dupla: [preencher com a observação real].
-- Correção realizada e arquivo alterado: [preencher].
-- Resultado após a correção: [preencher se a tarefa ficou mais clara].
+- **Possível barreira:** dificuldade de identificar se o filtro está ativo e como retornar à lista completa.
+- **Melhoria existente na interface:** o controle apresenta o rótulo “Mostrar todos” quando o filtro está ativo, indicando a ação disponível.
+- **Resultado da verificação automatizada registrada:** o filtro alternou corretamente entre dois indicadores em atenção e os três indicadores da lista completa.
+- **Benefício esperado:** facilitar a identificação do estado do filtro e da ação de retorno.
+
+### Teste cego por pares
+
+A atividade exige que outra dupla utilize a interface durante 60 segundos, sem orientação. As barreiras acima são hipóteses de usabilidade, não observações confirmadas de uma dupla visitante. As melhorias já constam da interface, mas não há registro que comprove que foram realizadas em resposta ao teste cego. A validação por pares e o resultado após eventual correção permanecem sem confirmação.
 
 ### Conclusão
 A verificação registrada indica que o filtro funciona conforme esperado. A conclusão sobre a experiência da dupla depende do registro da observação e da correção correspondente.
